@@ -1,0 +1,243 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY (FIX: cuma 1, gak dobel lagi) */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(180deg, #020617, #022c22);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+header {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    background: rgba(6,95,70,0.7);
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+nav a {
+    position: relative;
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* ANIMASI GARIS */
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #22c55e;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    text-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+.hero span {
+    color: #22c55e;
+    text-shadow: 0 0 15px #22c55e;
+}
+
+/* BUTTON */
+.btn {
+    padding: 12px 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.primary {
+    background: #16a34a;
+}
+
+.primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(34,197,94,0.4);
+}
+
+.glass {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+}
+
+.glass:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* COUNTDOWN */
+.countdown {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+}
+
+#countdown-timer {
+    font-size: 22px;
+    font-weight: bold;
+    color: #22c55e;
+}
+
+/* STARS */
+.stars span {
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: white;
+    animation: shooting 5s linear infinite;
+}
+
+@keyframes shooting {
+    from {transform: translate(0,0);}
+    to {transform: translate(-800px,800px);}
+}
+
+/* KALENDER */
+.kalender {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #065f46;
+}
+
+tr:nth-child(even) {
+    background: rgba(255,255,255,0.05);
+}
+
+tr:nth-child(odd) {
+    background: rgba(255,255,255,0.1);
+}
+
+/* SECTION */
+section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* KEGIATAN */
+.cards {
+    width: 80%;
+    margin: auto;
+}
+
+/* BARIS ATAS (4) */
+.row.top {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* BARIS BAWAH (3 → CENTER) */
+.row.bottom {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    max-width: 220px;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* ICON */
+.icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* GALERI */
+.gallery {
+    display: flex;
+    justify-content: center; /* tengah horizontal */
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+section {
+    scroll-margin-top: 80px;
+}

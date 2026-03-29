@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadhan 2027</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">🌙 Ramadhan 2027</div>
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#kalender">Kalender</a>
+        <a href="#ramadhan">Ramadhan</a>
+        <a href="#idulfitri">Idul Fitri</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+</header>
+
+<!-- BERANDA -->
+<section id="beranda" class="hero">
+    <div class="stars"></div>
+
+    <div class="hero-content">
+        <h1>Marhaban Ya <span>Ramadhan</span></h1>
+        <p>Perjalanan ibadah, kebersamaan, dan momen berharga</p>
+
+        <div class="btn-group">
+            <a href="#kegiatan"><button class="btn primary">Mulai</button></a>
+            <a href="#galeri"><button class="btn glass">Lihat Galeri</button></a>
+        </div>
+
+        <!-- COUNTDOWN -->
+        <div class="countdown">
+            <h3>Menuju Ramadhan Berikutnya</h3>
+            <p id="countdown-timer">Loading...</p>
+        </div>
+    </div>
+</section>
+
+<!-- KALENDER -->
+<section id="kalender" class="kalender">
+    <h2>Jadwal Puasa Ramadhan 2027</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Hari</th>
+                <th>Tanggal</th>
+                <th>Keterangan</th>
+            </tr>
+        </thead>
+        <tbody id="calendar-body"></tbody>
+    </table>
+
+    <p class="note">*Tanggal dapat berubah sesuai keputusan pemerintah</p>
+</section>
+
+<!-- AUDIO -->
+<section class="audio-section">
+    <h2>Takbiran</h2>
+    <button onclick="playAudio()" class="btn primary">▶ Play</button>
+    <button onclick="pauseAudio()" class="btn glass">⏸ Pause</button>
+
+    <audio id="takbir">
+        <source src="assets/audio/takbiran.mp3" type="audio/mpeg">
+    </audio>
+</section>
+
+<!-- KEGIATAN -->
+<section id="ramadhan" class="kegiatan">
+    <h2>Kegiatan Ramadhan</h2>
+
+    <div class="cards">
+
+    <!-- BARIS ATAS (4) -->
+    <div class="row top">
+
+        <div class="card">
+            <div class="icon">🕌</div>
+            <h3>Tarawih</h3>
+            <p>Shalat malam yang dilakukan setelah Isya di bulan Ramadhan.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍽️</div>
+            <h3>Buka Bersama</h3>
+            <p>Momen berbuka puasa bersama keluarga atau teman.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📖</div>
+            <h3>Tadarus</h3>
+            <p>Membaca dan memahami Al-Qur'an selama Ramadhan.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌇</div>
+            <h3>Ngabuburit</h3>
+            <p>Mengisi waktu menjelang berbuka dengan kegiatan santai.</p>
+        </div>
+
+    </div>
+
+    <!-- BARIS BAWAH (3 - CENTER) -->
+    <div class="row bottom">
+
+        <div class="card">
+            <div class="icon">🌙</div>
+            <h3>Sahur</h3>
+            <p>Makan sebelum subuh untuk menjalankan puasa.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🤲</div>
+            <h3>Beribadah</h3>
+            <p>Memperbanyak doa dan amalan baik.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">😴</div>
+            <h3>Tidur</h3>
+            <p>Istirahat untuk menjaga kesehatan selama puasa.</p>
+        </div>
+
+    </div>
+
+</div>
+    </div>
+</section>
+
+<section id="idulfitri" class="kegiatan">
+    <h2>Kegiatan Idul Fitri</h2>
+
+    <div class="cards">
+
+        <div class="row top">
+
+            <div class="card">
+                <div class="icon">🕌</div>
+                <h3>Shalat Id</h3>
+                <p>Shalat sunnah yang dilaksanakan pada pagi hari Idul Fitri.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🤝</div>
+                <h3>Silaturahmi</h3>
+                <p>Mengunjungi keluarga dan kerabat untuk mempererat hubungan.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🙏</div>
+                <h3>Bermaafan</h3>
+                <p>Saling memaafkan atas kesalahan yang telah lalu.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🍽️</div>
+                <h3>Makan Bersama</h3>
+                <p>Menikmati hidangan khas lebaran bersama keluarga.</p>
+            </div>
+
+        </div>
+
+        <div class="row bottom">
+
+            <div class="card">
+                <div class="icon">🎁</div>
+                <h3>Berbagi THR</h3>
+                <p>Memberikan hadiah atau uang kepada anak-anak dan keluarga.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🏠</div>
+                <h3>Open House</h3>
+                <p>Menerima tamu di rumah sebagai bentuk kebersamaan.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📸</div>
+                <h3>Foto Keluarga</h3>
+                <p>Mengabadikan momen kebersamaan di hari kemenangan.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="galeri">
+    <h2>Galeri Ramadhan</h2>
+
+    <div class="gallery">
+        <img src="assets/img/1.jpeg">
+        <img src="assets/img/2.jpeg">
+    </div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" class="tentang">
+    <h2>Tentang</h2>
+    <p>Ramadhan adalah bulan penuh berkah, ampunan, dan kebersamaan.</p>
+    <p><b>M. Dhio Firmansyah 2523159</b></p>
+</section>
+
+<footer>
+    <p>© Website Ramadhan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
